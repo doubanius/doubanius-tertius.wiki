@@ -7,6 +7,7 @@
 相当于功能的总目录了
 
 features/ui/index.js 两处：
+
 首先是把每个component给import进来
 ```import {
   Compose,                         
@@ -31,8 +32,10 @@ features/ui/util/async-components.js
 }
 ```
 等等
+
 据说是为了分开打一个webpack，load得快
 
 ## 组件本身
 比如GettingStarted就在features/getting_started/
+
 具体的参考各自的index.js
