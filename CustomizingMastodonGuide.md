@@ -23,3 +23,16 @@ features/ui/index.js 两处：
           <WrappedRoute path='/getting-started' component={GettingStarted} content={children} />
 ...
 ```
+
+刚刚那里不是直接调用的具体的组件，而是走了一个另外的文件过了一下：
+features/ui/util/async-components.js
+```export function Compose () {
+  return import(/* webpackChunkName: "features/compose" */'../../compose');
+}
+```
+等等
+据说是为了分开打一个webpack，load得快
+
+## 组件本身
+比如GettingStarted就在features/getting_started/
+具体的参考各自的index.js
