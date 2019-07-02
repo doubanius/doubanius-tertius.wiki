@@ -1,1 +1,2 @@
-Welcome to the doubanius-tertius wiki!
+第三新豆瓣开发文档
+[[CustomizingMastodonGuide]]
